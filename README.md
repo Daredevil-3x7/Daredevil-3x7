@@ -2,9 +2,7 @@
 
 Started 2022 my UI/UX Journey 👨‍🎨
 
-2023 I designed my fist WebApp for my Project [Sportsgeist ](https://github.com/SportsgeistXYZ) 🤝
-
-Now on my own journey to be a Front-End Developer 💻
+Now Vibe Coding myself into the future!
 
 Open to work and collaborate to build things that create impact 💯
 
